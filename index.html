@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRY_EXAMEN_2_APELLIDO_NOMBRE</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <h1 class="text-center">LISTA DE TAREAS</h1>
+ <div class="container mt-5">
+
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h1>Lista de Tareas</h1>
+        </div>
+
+        <div class="card-body">
+            <table class="table table-bordered text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Tarea</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaTareas">
+                </tbody>
+            </table>
+
+            <button class="btn btn-success" onclick="contarTareas()">
+                Contar tareas
+            </button>
+
+            <p class="mt-3 fw-bold" id="resultado"></p>
+        </div>
+    </div>
+
+</div>
+<script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="./public/js/tareas.js"></script>
+</body>
+</html>
